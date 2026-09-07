@@ -149,6 +149,7 @@ impl Bolt11Payment {
 			preimage,
 			secret: Some(payment_secret.clone()),
 			counterparty_skimmed_fee_msat: None,
+			claim_deadline: None,
 		};
 		let payment = PaymentDetails::new(
 			id,
@@ -230,6 +231,7 @@ impl Bolt11Payment {
 			preimage,
 			secret: Some(payment_secret.clone()),
 			counterparty_skimmed_fee_msat: None,
+			claim_deadline: None,
 		};
 		let payment = PaymentDetails::new(
 			id,
@@ -331,6 +333,7 @@ impl Bolt11Payment {
 					preimage: None,
 					secret: payment_secret,
 					counterparty_skimmed_fee_msat: None,
+					claim_deadline: None,
 				};
 				let payment = PaymentDetails::new(
 					payment_id,
@@ -361,6 +364,7 @@ impl Bolt11Payment {
 							preimage: None,
 							secret: payment_secret,
 							counterparty_skimmed_fee_msat: None,
+							claim_deadline: None,
 						};
 						let payment = PaymentDetails::new(
 							payment_id,
@@ -447,6 +451,7 @@ impl Bolt11Payment {
 					preimage: None,
 					secret: payment_secret,
 					counterparty_skimmed_fee_msat: None,
+					claim_deadline: None,
 				};
 
 				let payment = PaymentDetails::new(
@@ -478,6 +483,7 @@ impl Bolt11Payment {
 							preimage: None,
 							secret: payment_secret,
 							counterparty_skimmed_fee_msat: None,
+							claim_deadline: None,
 						};
 						let payment = PaymentDetails::new(
 							payment_id,
